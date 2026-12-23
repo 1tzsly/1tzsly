@@ -11,9 +11,9 @@ Casablanca, Morocco · [LinkedIn](https://www.linkedin.com/in/soulaymane-bourzim
 | Project | What it delivers | Architecture |
 |---|---|---|
 | **Wind farm IoT pipeline** | Turns raw turbine readings into four production KPIs, and keeps the data when ingestion, Redis or MongoDB goes down. Academic project on simulated data. | MQTT → Redis Streams (consumer groups) → MongoDB aggregations → Streamlit. Idempotent writes, optional automatic failover with Redis Sentinel and a MongoDB replica set. |
-| **Used laptop price checker** | Tells a buyer in Morocco whether a used gaming laptop ad is fairly priced, and says "not enough data" when it cannot. Prototype. | Saved ads → spec extraction from French, Arabic, Darija and English text → price statistics in Python and PySpark. Airflow loads PostgreSQL. |
+| **[Used laptop price checker](https://github.com/1tzsly/laptop-deal-checker)** | Tells a buyer in Morocco whether a used gaming laptop ad is fairly priced, and says "not enough data" when it cannot. Prototype. | Saved ads → spec extraction from French, Arabic, Darija and English text → price statistics in Python and PySpark. Airflow loads PostgreSQL. |
 
-Both repositories are currently private.
+The wind farm repository is private.
 
 ## Tech stack
 
