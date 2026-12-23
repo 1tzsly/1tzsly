@@ -6,6 +6,8 @@ I build small, tested data pipelines from end to end: ingestion, streaming, stor
 
 Casablanca, Morocco · [LinkedIn](https://www.linkedin.com/in/soulaymane-bourzime/) · [s.bourzime@gmail.com](mailto:s.bourzime@gmail.com)
 
+[Version française](README.fr.md)
+
 ## Featured projects
 
 - **[Wind farm IoT pipeline](https://github.com/1tzsly/wind-farm-iot-pipeline)**: an academic project that turns simulated turbine readings into four production KPIs and keeps the data when ingestion, Redis or MongoDB goes down. Tools: Python, MQTT, Redis Streams, MongoDB, Streamlit, Docker Compose.
