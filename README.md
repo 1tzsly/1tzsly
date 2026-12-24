@@ -1,6 +1,6 @@
 # Soulaymane Bourzime
 
-**Big Data student at CMC Casablanca-Settat (OFPPT), looking for a Junior Data Engineer role.**
+**Big Data student at CMC Casablanca-Settat (OFPPT), second year of the Technicien Spécialisé diploma (Bac+2) in Artificial Intelligence, Big Data option, looking for a data internship in Casablanca.**
 
 I build small, tested data pipelines from end to end: ingestion, streaming, storage, orchestration and KPIs. Each one runs locally with Docker Compose and is checked by CI.
 

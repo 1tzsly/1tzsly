@@ -1,6 +1,6 @@
 # Soulaymane Bourzime
 
-**Étudiant en Big Data au CMC Casablanca-Settat (OFPPT), à la recherche d'un poste de Data Engineer junior.**
+**Étudiant en Big Data au CMC Casablanca-Settat (OFPPT), en deuxième année de Technicien Spécialisé (Bac+2) en Intelligence Artificielle, option Big Data, à la recherche d'un stage en data à Casablanca.**
 
 Je construis de petits pipelines de données testés, de bout en bout : ingestion, streaming, stockage, orchestration et KPI. Chacun s'exécute en local avec Docker Compose et est vérifié par une CI.
 
