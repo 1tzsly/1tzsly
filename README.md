@@ -6,6 +6,8 @@ I build small, tested data pipelines from end to end: ingestion, streaming, stor
 
 Casablanca, Morocco · [LinkedIn](https://www.linkedin.com/in/soulaymane-bourzime/) · [s.bourzime@gmail.com](mailto:s.bourzime@gmail.com)
 
+Languages: Arabic, French, English
+
 [Version française](README.fr.md)
 
 ## Featured projects

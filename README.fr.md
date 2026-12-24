@@ -6,6 +6,8 @@ Je construis de petits pipelines de données testés, de bout en bout : ingestio
 
 Casablanca, Maroc · [LinkedIn](https://www.linkedin.com/in/soulaymane-bourzime/) · [s.bourzime@gmail.com](mailto:s.bourzime@gmail.com)
 
+Langues : arabe, français, anglais
+
 [English version](README.md)
 
 ## Projets principaux
